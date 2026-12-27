@@ -1,0 +1,369 @@
+# Copyright (C) 2026 DuneHost
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-19T12:47:09+00:00\n"
+"Project-Id-Version: DuneHost Image 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dunehost-image\n"
+"X-Domain: dunehost-image\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: dunehost-image.php:3
+#: dunehost-image.php:56
+#: dunehost-image.php:628
+msgid "DuneHost Image"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: dunehost-image.php:4
+#: dunehost-image.php:8
+msgid "https://dune.host/"
+msgstr ""
+
+#. Description of the plugin
+#: dunehost-image.php:5
+msgid "Local, credit-free image optimization for WordPress. Automatically resizes oversized JPEG/PNG uploads, converts them to AVIF/WebP with fallback, preserves originals, and bulk-optimizes existing media with detailed reporting."
+msgstr ""
+
+#. Author of the plugin
+#: dunehost-image.php:7
+msgid "DuneHost"
+msgstr ""
+
+#: dunehost-image.php:56
+#: dunehost-image.php:74
+#: dunehost-image.php:591
+msgid "Images"
+msgstr ""
+
+#: dunehost-image.php:59
+#: dunehost-image.php:73
+msgid "Overview"
+msgstr ""
+
+#: dunehost-image.php:591
+msgid "Active"
+msgstr ""
+
+#: dunehost-image.php:591
+msgid "Needs attention"
+msgstr ""
+
+#: dunehost-image.php:591
+msgid "Automatic image optimization for faster page loads."
+msgstr ""
+
+#: dunehost-image.php:591
+#: dunehost-image.php:631
+msgid "Images optimized"
+msgstr ""
+
+#: dunehost-image.php:591
+#: dunehost-image.php:631
+msgid "Image weight reduced"
+msgstr ""
+
+#: dunehost-image.php:591
+#: dunehost-image.php:631
+msgid "Storage reclaimed from cleanup"
+msgstr ""
+
+#: dunehost-image.php:605
+msgid "Hide Advanced Tools"
+msgstr ""
+
+#: dunehost-image.php:606
+#: dunehost-image.php:634
+#: dunehost-image.php:635
+msgid "Advanced Tools"
+msgstr ""
+
+#: dunehost-image.php:607
+msgid "Scanning…"
+msgstr ""
+
+#: dunehost-image.php:608
+msgid "Scan failed"
+msgstr ""
+
+#: dunehost-image.php:609
+msgid "✓ All Media Library images are optimized."
+msgstr ""
+
+#: dunehost-image.php:610
+#: dunehost-image.php:633
+msgid "Scan Images"
+msgstr ""
+
+#: dunehost-image.php:611
+msgid "Checking…"
+msgstr ""
+
+#: dunehost-image.php:612
+msgid "Check failed"
+msgstr ""
+
+#: dunehost-image.php:613
+msgid "✓ Existing optimized images already match the current settings."
+msgstr ""
+
+#: dunehost-image.php:614
+#: dunehost-image.php:633
+msgid "Check Images"
+msgstr ""
+
+#: dunehost-image.php:615
+msgid "Re-optimizing "
+msgstr ""
+
+#: dunehost-image.php:616
+msgid "Re-optimization complete: "
+msgstr ""
+
+#: dunehost-image.php:617
+msgid "Optimizing images "
+msgstr ""
+
+#: dunehost-image.php:618
+msgid "Optimization complete: "
+msgstr ""
+
+#: dunehost-image.php:628
+msgid "Automatic image optimization for a faster WordPress site."
+msgstr ""
+
+#: dunehost-image.php:628
+msgid "DuneHost Image:"
+msgstr ""
+
+#: dunehost-image.php:628
+msgid "removed"
+msgstr ""
+
+#: dunehost-image.php:630
+msgid "Image optimization is active"
+msgstr ""
+
+#: dunehost-image.php:630
+msgid "Automatic optimization is off"
+msgstr ""
+
+#: dunehost-image.php:630
+msgid "New images are optimized automatically when you upload them."
+msgstr ""
+
+#: dunehost-image.php:630
+msgid "New uploads will not be optimized until automatic optimization is enabled."
+msgstr ""
+
+#: dunehost-image.php:631
+msgid "Image Report"
+msgstr ""
+
+#: dunehost-image.php:632
+msgid "Automatic Optimization"
+msgstr ""
+
+#: dunehost-image.php:632
+msgid "Dune can optimize new JPEG and PNG images automatically when they are uploaded."
+msgstr ""
+
+#: dunehost-image.php:632
+msgid "Optimize new images automatically"
+msgstr ""
+
+#: dunehost-image.php:632
+msgid "Recommended for most websites."
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Existing Images"
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Find images already in your Media Library and safely optimize them."
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Optimize Images"
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Re-optimize existing images"
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Changed image quality or format? Dune can re-create previously optimized images from their preserved source. Nothing runs automatically."
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Re-optimize Images"
+msgstr ""
+
+#: dunehost-image.php:633
+msgid "Detailed log"
+msgstr ""
+
+#: dunehost-image.php:634
+msgid "Maintenance, diagnostics and expert controls."
+msgstr ""
+
+#: dunehost-image.php:635
+msgid "These controls are intended for site maintenance and troubleshooting. Most websites do not need them during normal operation."
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Image Settings"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "These settings control how Dune creates optimized image files. The defaults are suitable for most sites."
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Maximum image dimension"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Images larger than this are resized. Smaller images are still compressed and converted."
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Preferred modern format"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "AVIF → WebP fallback"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "WebP → AVIF fallback"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Image quality"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Balanced — recommended"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "High quality"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Smaller files"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Custom"
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Choose the balance between visual quality and file size. Balanced is recommended for most websites."
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Custom values are for advanced tuning."
+msgstr ""
+
+#: dunehost-image.php:636
+msgid "Save Settings"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "System Compatibility"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "Image engine"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "✓ Supported"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "✕ Not supported"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "Automatic optimization"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "✓ Active"
+msgstr ""
+
+#: dunehost-image.php:637
+msgid "Disabled"
+msgstr ""
+
+#: dunehost-image.php:640
+msgid "DuneHost Image Pro — Active"
+msgstr ""
+
+#: dunehost-image.php:640
+msgid "Advanced auditing and reporting tools are available above. Free optimization remains unlimited."
+msgstr ""
+
+#: dunehost-image.php:642
+msgid "Additional tools with DuneHost Image Pro"
+msgstr ""
+
+#: dunehost-image.php:642
+msgid "DuneHost Image Pro is a separately installed extension for full uploads auditing, usage analysis and verified cleanup. Unlimited automatic and Media Library optimization remains free."
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Original Image Management"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Dune is currently retaining"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "original files using"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid ". Download a backup before removing anything."
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Download All Originals (.zip)"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Dune will delete only originals it can verify have a modern replacement and no remaining WordPress/theme/CSS reference. Continue?"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "I have tested the site and understand this permanently removes verified originals."
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Remove Verified Originals"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Original deletion is unavailable until reference-safety acceptance and explicit site-owner authorization. Your originals are preserved."
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "Safety check:"
+msgstr ""
+
+#: dunehost-image.php:646
+msgid "before deletion Dune re-scans WordPress database references and theme/CSS/generated files. Any original still referenced, missing a verified modern replacement, or otherwise uncertain is kept."
+msgstr ""
